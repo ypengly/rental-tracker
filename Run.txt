@@ -1,0 +1,32 @@
+
+Run this first:
+
+```cmd
+"C:\Program Files\PostgreSQL\18\bin\pg_ctl.exe" -D "C:\Program Files\PostgreSQL\18\data" start
+```
+
+CMD 1 — Backend
+
+```cmd
+cd /d D:\2_Daily_PJ\rental-tracker\backend
+npm run dev
+```
+ CMD 2 — Frontend
+
+Open another CMD:
+
+```cmd
+cd /d D:\2_Daily_PJ\rental-tracker\frontend
+npm run dev
+```
+
+Then open:
+
+```text
+http://localhost:5173
+```
+
+
+```text
+PostgreSQL → Backend → Frontend → http://localhost:5173
+```
